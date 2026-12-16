@@ -2,10 +2,8 @@
 name: Deploy static content to Pages
 
 on:
-  # Runs on pushes targeting the default branch
-  push:
-    branches: ["main"]
-
+  # Manual only. It publishes the folder as it is, which breaks the links on a project
+  # address, so pages.yml (which adds the repository path) does the publishing on every push.
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
