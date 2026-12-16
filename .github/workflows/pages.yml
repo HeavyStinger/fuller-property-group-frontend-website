@@ -1,0 +1,43 @@
+name: Deploy preview to GitHub Pages
+
+# One-time setup: repository Settings > Pages > Build and deployment > Source: GitHub Actions.
+# The site's links start at "/", so for a normal repository (served at user.github.io/repo/)
+# the build step below puts a copy of the site under /repo. A <user>.github.io repo or a
+# custom domain (CNAME file) is served from the root and is published as it is.
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Put the site under the repository path
+        run: |
+          REPO="${GITHUB_REPOSITORY#*/}"
+          OWNER="${GITHUB_REPOSITORY_OWNER}"
+          if [ "${REPO,,}" = "${OWNER,,}.github.io" ] || [ -f CNAME ]; then
+            mkdir dist && rsync -a --exclude=.git --exclude=.github --exclude=dist --exclude='test*.html' ./ dist/
+          else
+            python .github/scripts/base_path.py --out dist --base "/${REPO}"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

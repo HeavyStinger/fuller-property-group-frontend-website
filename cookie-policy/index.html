@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex, nofollow"><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.removeItem=function(k){if(k==='base44_access_token'){try{var t=this.getItem(k);t&&(document.cookie='base44_sign_out_token='+encodeURIComponent(t)+';path=/api/apps/auth/logout;max-age=60'+(location.protocol!=='https:'?';SameSite=Strict':window.top!==window.self?';SameSite=None;Secure;Partitioned':';SameSite=Strict;Secure'))}catch(e){}}return o.call(this,k)}})();</script><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link as="image" href="/media/2d4c39d4-b40ba226e993c27f4bb898a5f3443fdc_fpg-logo-white.png" rel="preload"/><link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Fjalla+One&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link data-precedence="default" href="/assets/index-D_MK0SEH.css" rel="stylesheet"/><title>Cookie Policy | Fuller Property Group</title><meta content="Cookie Policy on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." name="description"/><link href="/assets/index-DDZ6HBHd.js" rel="modulepreload"/><link href="/assets/jsx-runtime-BiX_BIZ9.js" rel="modulepreload"/><link href="/assets/auth-middleware-DWa7Hyk0.js" rel="modulepreload"/><link href="/assets/not-found-i5RsCZif.js" rel="modulepreload"/><link href="/assets/invariant-CgFvOqN2.js" rel="modulepreload"/><link href="/assets/link-BnZl1UKl.js" rel="modulepreload"/><link href="/assets/useMatch-DL_ag0fI.js" rel="modulepreload"/><link href="/assets/preload-helper-bOBpcnOh.js" rel="modulepreload"/><link href="/assets/useRouter-C4bvzXfC.js" rel="modulepreload"/><link href="/assets/dist-BgIx1jMT.js" rel="modulepreload"/><link href="/assets/dist-BiGSJFeU.js" rel="modulepreload"/><link href="/assets/utils-FREdMtAG.js" rel="modulepreload"/><link href="/assets/dist-Xdu540Lp.js" rel="modulepreload"/><link href="/assets/subscription-D8j3fJ69.js" rel="modulepreload"/><link href="/assets/pricing-store-BwzmeKRX.js" rel="modulepreload"/><link href="/assets/price-ranges-D79HFcza.js" rel="modulepreload"/><link href="/assets/cookie-policy-CoHFqDOV.js" rel="modulepreload"/><link href="/assets/LegalPage-DtTyTvW2.js" rel="modulepreload"/><link href="/media/0cd5270b-8ef19d1f311b2a1fbd4d5d1f808e9a55_fpg-logo-transparent.png" rel="icon" type="image/png"/><link href="/media/0cd5270b-8ef19d1f311b2a1fbd4d5d1f808e9a55_fpg-logo-transparent.png" rel="apple-touch-icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><meta content="Cookie Policy | Fuller Property Group" property="og:title"/><meta content="Cookie Policy on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." property="og:description"/><meta content="/media/1a03e1bd-cc918827290207d5fc815c31c43895a4_logo.png" property="og:image"/><meta content="https://fullerpropertygroupbz.com/cookie-policy" property="og:url"/><meta content="website" property="og:type"/><meta content="Fuller Property Group" property="og:site_name"/><meta content="Cookie Policy | Fuller Property Group" name="twitter:title"/><meta content="Cookie Policy on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." name="twitter:description"/><meta content="/media/1a03e1bd-cc918827290207d5fc815c31c43895a4_logo.png" name="twitter:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://fullerpropertygroupbz.com/cookie-policy" name="twitter:url"/><meta content="wTm9zLnKbW5uTI9qn6BDmoqGP2LJehSHGT7rkWU38kw" name="google-site-verification"/><link href="https://fullerpropertygroupbz.com/cookie-policy" rel="canonical"/><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Fuller Property Group", "url": "https://fullerpropertygroupbz.com"}</script><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Fuller Property Group", "url": "https://fullerpropertygroupbz.com", "logo": "/media/249ee189-cc918827290207d5fc815c31c43895a4_logo.png"}</script><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fullerpropertygroupbz.com/"}, {"@type": "ListItem", "position": 2, "name": "Cookie Policy", "item": "https://fullerpropertygroupbz.com/cookie-policy"}]}</script><script>
+(function () {
+  var CLOSED_KEY = 'b44_demo_banner_closed';
+  var token = null;
+  try {
+    // The first load still carries the token in the URL: the SDK stores it after this runs.
+    token = new URLSearchParams(location.search).get('access_token') || localStorage.getItem('base44_access_token');
+  } catch (e) {}
+  var claims = null;
+  try {
+    var part = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    claims = JSON.parse(atob(part + '==='.slice((part.length + 3) % 4)));
+  } catch (e) {}
+  if (!claims || claims.synthetic_origin !== 'demo' || !(claims.exp * 1000 > Date.now())) return;
+  try { if (sessionStorage.getItem(CLOSED_KEY)) return; } catch (e) {}
+
+  var show = function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('role', 'status');
+    bar.setAttribute('data-testid', 'b44-demo-banner');
+    bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;margin:0 auto;max-width:560px;z-index:2147483647;'
+      + 'display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:#18181b;color:#fafafa;'
+      + 'font:14px/1.4 system-ui,-apple-system,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25)';
+    var text = document.createElement('span');
+    text.style.flex = '1';
+    text.textContent = "This is a demo. File uploads, generating text or images, and payments work once you use the template.";
+    var cta = document.createElement('a');
+    cta.href = "https://app.base44.com/remix-app/6afb92c5e097d38c5af46ac7";
+    cta.target = '_top';
+    cta.setAttribute('data-testid', 'b44-demo-banner-use-template');
+    cta.textContent = "Use template";
+    cta.style.cssText = 'flex:none;padding:6px 12px;border-radius:8px;background:#fafafa;color:#18181b;font-weight:600;text-decoration:none;white-space:nowrap';
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close');
+    close.textContent = '\u00d7';
+    close.style.cssText = 'background:none;border:0;color:inherit;font-size:20px;line-height:1;cursor:pointer;padding:0 4px';
+    var dismiss = function () {
+      bar.remove();
+      observer.disconnect();
+      window.removeEventListener('resize', place);
+      try { sessionStorage.setItem(CLOSED_KEY, '1'); } catch (e) {}
+    };
+    close.onclick = dismiss;
+    bar.appendChild(text);
+    bar.appendChild(cta);
+    bar.appendChild(close);
+    document.body.appendChild(bar);
+    // The "Edit with Base44" badge sits in the same corner on narrow screens: stand above it while it shows.
+    var place = function () {
+      var badge = document.getElementById('base44-edit-badge');
+      var b = badge && badge.getBoundingClientRect();
+      var r = bar.getBoundingClientRect();
+      var overlaps = b && b.height && b.left < r.right && b.right > r.left;
+      bar.style.bottom = (overlaps ? Math.max(16, window.innerHeight - b.top + 8) : 16) + 'px';
+    };
+    place();
+    var observer = new MutationObserver(place);
+    observer.observe(document.body, { childList: true });
+    window.addEventListener('resize', place);
+    // On a phone it covers the app's own bottom controls (a nav bar, an add button): show it once, then step aside.
+    if (window.innerWidth <= 640) setTimeout(dismiss, 10000);
+  };
+  if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+})();
+</script><meta content="on" name="base44-analytics"/><script id="b44-consent-listener">(function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+</script><meta content="on" data-source="default" name="base44-visitor-tracking"/><script id="b44-visitor-tracking">(function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+</script><script src="/nav.js" defer></script><link rel="stylesheet" href="/header.css"><link rel="stylesheet" href="/footer.css"></head><body data-react-root="true"><!--$--><div class="flex min-h-screen flex-col bg-ivory"><header class="fixed inset-x-0 top-0 z-50 transition-all duration-500 border-b-2 border-gold bg-navy shadow-[0_10px_30px_rgba(61,16,29,0.22)]"><div class="container-fpg flex h-[72px] items-center justify-between md:h-[84px]"><a class="group flex items-center" aria-label="Fuller Property Group home" href="/"><img src="/media/2d4c39d4-b40ba226e993c27f4bb898a5f3443fdc_fpg-logo-white.png" alt="Fuller Property Group" class="h-14 w-28 md:h-[68px] md:w-[136px]"/></a><nav class="hidden items-center gap-6 lg:flex xl:gap-8" aria-label="Main"><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/">Home</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/properties?kind=sale">Buy</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/properties?kind=rent">Rent</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/subdivisions">Subdivisions</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/services">Services</a><details data-fpg-drop="" class="relative"><summary class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft cursor-pointer" style="list-style:none">Pricing ▾</summary><div class="bg-navy border border-gold" style="position:absolute;left:0;top:calc(100% + 14px);min-width:230px;z-index:60;display:flex;flex-direction:column;padding:6px 0"><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/listing-plans" style="padding:10px 18px;white-space:nowrap">Listing Plans</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/payment-methods" style="padding:10px 18px;white-space:nowrap">Payment Methods</a></div></details></nav><div class="hidden items-center gap-5 lg:flex"><button type="button" class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft">Sign In</button><a class="btn-gold" href="/sell">List Your Property<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-3.5 w-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div><div class="flex items-center gap-1 lg:hidden"><button type="button" aria-label="Open menu" aria-expanded="false" class="flex h-10 w-10 items-center justify-center text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div><div class="overflow-hidden border-t border-white/10 bg-navy lg:hidden max-h-0 opacity-0"><div class="container-fpg flex flex-col gap-1 py-5"><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/">Home</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/properties?kind=sale">Buy</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/properties?kind=rent">Rent</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/subdivisions">Subdivisions</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/services">Services</a><details data-fpg-drop=""><summary class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85 cursor-pointer" style="list-style:none">Pricing ▾</summary><div class="flex flex-col" style="padding-left:16px"><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/listing-plans">Listing Plans</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/payment-methods">Payment Methods</a></div></details><button type="button" class="border-b border-white/10 py-3 text-left font-body text-[11px] uppercase tracking-[0.22em] text-white/85">Sign In</button><a class="btn-gold mt-4 w-full" href="/sell">List Your Property</a></div></div></header><main class="flex-1 pt-[72px] md:pt-[84px]"><section class="fpg-page-hero"><span class="inline-block absolute inset-0 h-full w-full" data-base44-image="" data-base44-image-src="/media/7eefa5ac-4f9c4a1e21c8823496c8e94d90845f81_generated_image.png"><span class="block relative w-full h-full overflow-hidden"></span></span><div class="fpg-page-hero-content"><div class="container-fpg"><p class="eyebrow text-gold">Trust and legal</p><h1 class="mt-6 max-w-[900px] font-heading text-[clamp(2.1rem,1.3rem+2.6vw,3.6rem)] leading-[1.08]">Cookie Policy</h1><p class="mt-5 max-w-[640px] font-body text-[16px] font-medium leading-relaxed text-white/95">The cookies and similar technologies the platform actually uses, and how to control them.</p><span class="fpg-page-hero-accent" aria-hidden="true"></span></div></div></section><section class="bg-ivory py-14 md:py-20"><div class="container-fpg"><div class="mx-auto max-w-[880px]"><div class="flex flex-wrap items-center gap-x-6 gap-y-3 border border-navy/10 bg-white px-5 py-4"><span class="flex items-center gap-2 font-body text-[10px] font-semibold uppercase tracking-[0.18em] text-navy/60"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text h-3.5 w-3.5 text-[#8A6914]"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>Version <!-- -->1.0</span><span class="flex items-center gap-2 font-body text-[10px] font-semibold uppercase tracking-[0.18em] text-navy/60"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check h-3.5 w-3.5 text-[#8A6914]"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>Draft, pending approval</span><span class="font-body text-[10px] font-semibold uppercase tracking-[0.18em] text-navy/45">Last updated <!-- -->not yet dated</span></div><div class="mt-5 border-l-2 border-gold bg-[#FBF4E4] px-5 py-4"><p class="font-body text-[13px] font-semibold uppercase tracking-[0.14em] text-[#8A6914]">Working draft</p><p class="mt-2 font-body text-[13.5px] leading-relaxed text-navy/75">This policy is published here for review only. It has not yet been approved by Fuller Property Group management or by qualified Belizean counsel, and it is not legal advice. Policies are marked approved on this page once that review is complete.</p></div><article class="mt-6 border border-navy/10 bg-white px-6 py-9 sm:px-10 sm:py-12"><div class="space-y-6"><h2 class="!mt-10 border-t border-navy/10 pt-7 font-heading text-[21px] leading-snug text-navy first:!mt-0 first:border-0 first:pt-0 sm:text-[23px]">1. What cookies are</h2><p class="font-body text-[15px] leading-[1.85] text-navy/75">Cookies and similar technologies are small pieces of data that a website stores in your browser. They let a site remember that you are signed in, keep your preferences and understand which pages are being used. Some are required for the site to work; others are optional.</p><h2 class="!mt-10 border-t border-navy/10 pt-7 font-heading text-[21px] leading-snug text-navy first:!mt-0 first:border-0 first:pt-0 sm:text-[23px]">2. What the platform uses</h2><p class="font-body text-[15px] leading-[1.85] text-navy/75"><strong class="font-semibold text-navy">Strictly necessary.</strong> A session cookie keeps you signed in and protects your account while you use the dashboard. Without it the marketplace cannot tell you apart from another visitor, so these cannot be switched off.</p><p class="font-body text-[15px] leading-[1.85] text-navy/75"><strong class="font-semibold text-navy">Security and fraud prevention.</strong> Cookies and server-side records help us detect abusive traffic, repeated failed sign-ins and automated scraping of listings.</p><p class="font-body text-[15px] leading-[1.85] text-navy/75"><strong class="font-semibold text-navy">Preferences.</strong> Your saved searches, saved properties, alert settings and interface choices are stored against your account, and small browser values remember choices such as a dismissed prompt.</p><p class="font-body text-[15px] leading-[1.85] text-navy/75"><strong class="font-semibold text-navy">Visitor measurement.</strong> We record page views on listings and developments, together with the referring source, so owners can see how their listing is being found and so we can understand which parts of the marketplace are useful. This information is aggregated and is not used to build advertising profiles.</p><p class="font-body text-[15px] leading-[1.85] text-navy/75"><strong class="font-semibold text-navy">Third-party services.</strong> Embedded maps, fonts and payment pages may set their own cookies when they load. Their handling of information is governed by their own policies.</p><h2 class="!mt-10 border-t border-navy/10 pt-7 font-heading text-[21px] leading-snug text-navy first:!mt-0 first:border-0 first:pt-0 sm:text-[23px]">3. Your choices</h2><p class="font-body text-[15px] leading-[1.85] text-navy/75">When you first visit, you can accept or decline optional cookies. Declining keeps the marketplace working: strictly necessary cookies stay, and optional measurement is limited. You can change your choice at any time from the cookie preferences control, and you can clear cookies in your browser settings, which will sign you out.</p><p class="font-body text-[15px] leading-[1.85] text-navy/75">Blocking all cookies may prevent sign-in, saving a property or completing a payment.</p><h2 class="!mt-10 border-t border-navy/10 pt-7 font-heading text-[21px] leading-snug text-navy first:!mt-0 first:border-0 first:pt-0 sm:text-[23px]">4. Changes</h2><p class="font-body text-[15px] leading-[1.85] text-navy/75">If we introduce a new category of cookie, we will describe it here and ask for your choice again where consent is required.</p></div></article><div class="mt-10 grid gap-6 border border-navy/10 bg-white p-6 sm:grid-cols-[1.4fr_1fr] sm:p-8"><div><p class="eyebrow text-[#8A6914]">Questions about this policy</p><p class="mt-3 font-body text-[13.5px] leading-relaxed text-navy/65">Ask us about anything on this page. If your question concerns a payment, a listing or a report, include the reference so it can be traced.</p><a class="btn-maroon mt-5" href="/contact">Contact us</a></div><div><p class="eyebrow text-[#8A6914]">Other policies</p><ul class="mt-3 space-y-2.5"><li><a class="group flex items-start justify-between gap-3 font-body text-[12.5px] leading-snug text-navy/70 transition-colors hover:text-[#8A6914]" href="/terms"><span>Terms and Conditions</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right mt-0.5 h-3.5 w-3.5 shrink-0 text-gold transition-transform group-hover:translate-x-0.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></li><li><a class="group flex items-start justify-between gap-3 font-body text-[12.5px] leading-snug text-navy/70 transition-colors hover:text-[#8A6914]" href="/privacy"><span>Privacy Policy</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right mt-0.5 h-3.5 w-3.5 shrink-0 text-gold transition-transform group-hover:translate-x-0.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></li><li><a class="group flex items-start justify-between gap-3 font-body text-[12.5px] leading-snug text-navy/70 transition-colors hover:text-[#8A6914]" href="/refund-policy"><span>Refund and Cancellation Policy</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right mt-0.5 h-3.5 w-3.5 shrink-0 text-gold transition-transform group-hover:translate-x-0.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></li><li><a class="group flex items-start justify-between gap-3 font-body text-[12.5px] leading-snug text-navy/70 transition-colors hover:text-[#8A6914]" href="/legal-disclaimer"><span>Legal Disclaimer</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right mt-0.5 h-3.5 w-3.5 shrink-0 text-gold transition-transform group-hover:translate-x-0.5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></li></ul></div></div><p class="mt-8 font-body text-[12px] leading-relaxed text-navy/45">Fuller Property Group is a Belizean property marketplace and marketing company. It is not a real estate brokerage and does not provide legal advice.</p></div></div></section></main><footer class="fpg-footer relative overflow-hidden"><div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:radial-gradient(circle at 20% 30%, #D4AF37 0, transparent 42%), radial-gradient(circle at 78% 68%, #D4AF37 0, transparent 38%)"></div><div class="container-fpg relative py-14 md:py-20"><div class="grid gap-10 border-b border-white/10 pb-12 md:grid-cols-[1.4fr_1fr] md:items-start md:gap-16"><div><p class="font-heading text-3xl leading-none tracking-[0.04em] text-white">FPG</p><p class="mt-3 font-body text-[10px] uppercase leading-relaxed tracking-[0.3em] text-gold">Fuller Property Group</p><p class="mt-6 max-w-[360px] font-body text-sm leading-relaxed text-white/60">Fuller Property Group is Belize&#x27;s owner-direct property marketplace, connecting property owners and developers with buyers and tenants through transparent listing subscriptions and professional marketing services.</p><p class="mt-6 font-heading text-xl italic text-gold">Skip the Realtor. No Commissions.</p></div><div class="md:justify-self-end"><p class="eyebrow text-gold">Let&#x27;s connect.</p><p class="mt-4 max-w-[320px] font-body text-sm leading-relaxed text-white/60">Have a question about listing your property, professional marketing services or subdivision developments? We&#x27;re here to help.</p><div class="mt-6 flex flex-wrap gap-3"><a class="btn-gold" href="/contact">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-3.5 w-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a class="btn-outline-light" href="/sell">List Your Property</a><a class="btn-outline-light" href="/services#quote">Request a Quotation</a></div><p class="mt-5 font-body text-[11px] uppercase tracking-[0.18em] text-white/40">Belize City · Belize</p></div></div><div class="grid grid-cols-2 gap-x-6 gap-y-10 pt-12 md:grid-cols-4"><nav aria-label="Marketplace"><p class="eyebrow text-gold">Marketplace</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/properties?kind=sale">Buy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/properties?kind=rent">Rent</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/subdivisions">Subdivisions</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/sell">List a Property</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/listing-plans">Listing Plans</a></li></ul></nav><nav aria-label="Company"><p class="eyebrow text-gold">Company</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/about">About Us</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/services">Our Services</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/contact">Contact Us</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/faq">Frequently Asked Questions</a></li></ul></nav><nav aria-label="Trust and Safety"><p class="eyebrow text-gold">Trust and Safety</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/property-verification">Property Verification</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/safety">Safety and Fraud Prevention</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/listing-guidelines">Listing Guidelines</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/report-listing">Report a Listing</a></li></ul></nav><nav aria-label="Legal"><p class="eyebrow text-gold">Legal</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/terms">Terms and Conditions</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/privacy">Privacy Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/refund-policy">Refund and Cancellation Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold active" href="/cookie-policy" data-status="active" aria-current="page">Cookie Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/legal-disclaimer">Legal Disclaimer</a></li></ul></nav></div><div class="mt-12 flex flex-col gap-5 border-t border-white/10 pt-7 text-white/40 md:flex-row md:items-center md:justify-between"><p class="font-body text-[10px] uppercase tracking-[0.2em]">© <!-- -->2026<!-- --> Fuller Property Group. All rights reserved.</p><p class="max-w-[560px] font-body text-[11px] leading-relaxed text-white/35">FPG is a property marketplace and marketing company. It is not a real estate brokerage, takes no sales commission, and does not take part in the transaction between a buyer and an owner. Subscription fees and optional service charges apply to owners.</p></div></div></footer></div><!--/$--><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><script type="module">
+if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6afb92c5e097d38c5af46ac7";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+</script><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-DDZ6HBHd.js","/assets/jsx-runtime-BiX_BIZ9.js","/assets/auth-middleware-DWa7Hyk0.js","/assets/not-found-i5RsCZif.js","/assets/invariant-CgFvOqN2.js","/assets/link-BnZl1UKl.js","/assets/useMatch-DL_ag0fI.js","/assets/preload-helper-bOBpcnOh.js","/assets/useRouter-C4bvzXfC.js","/assets/dist-BgIx1jMT.js","/assets/dist-BiGSJFeU.js","/assets/utils-FREdMtAG.js","/assets/dist-Xdu540Lp.js","/assets/subscription-D8j3fJ69.js","/assets/pricing-store-BwzmeKRX.js","/assets/price-ranges-D79HFcza.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-DDZ6HBHd.js"}}]},"/cookie-policy":$R[8]={preloads:$R[9]=["/assets/cookie-policy-CoHFqDOV.js","/assets/LegalPage-DtTyTvW2.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1797200909302,s:"success",ssr:!0},$R[12]={i:" cookie-policy cookie-policy",u:1797200909447,s:"success",l:$R[13]={id:null,slug:"cookies",title:"Cookie Policy",summary:"The cookies and similar technologies the platform actually uses, and how to control them.",category:"legal",version:"1.0",status:"draft",body:"## 1. What cookies are\n\nCookies and similar technologies are small pieces of data that a website stores in your browser. They let a site remember that you are signed in, keep your preferences and understand which pages are being used. Some are required for the site to work; others are optional.\n\n## 2. What the platform uses\n\n**Strictly necessary.** A session cookie keeps you signed in and protects your account while you use the dashboard. Without it the marketplace cannot tell you apart from another visitor, so these cannot be switched off.\n\n**Security and fraud prevention.** Cookies and server-side records help us detect abusive traffic, repeated failed sign-ins and automated scraping of listings.\n\n**Preferences.** Your saved searches, saved properties, alert settings and interface choices are stored against your account, and small browser values remember choices such as a dismissed prompt.\n\n**Visitor measurement.** We record page views on listings and developments, together with the referring source, so owners can see how their listing is being found and so we can understand which parts of the marketplace are useful. This information is aggregated and is not used to build advertising profiles.\n\n**Third-party services.** Embedded maps, fonts and payment pages may set their own cookies when they load. Their handling of information is governed by their own policies.\n\n## 3. Your choices\n\nWhen you first visit, you can accept or decline optional cookies. Declining keeps the marketplace working: strictly necessary cookies stay, and optional measurement is limited. You can change your choice at any time from the cookie preferences control, and you can clear cookies in your browser settings, which will sign you out.\n\nBlocking all cookies may prevent sign-in, saving a property or completing a payment.\n\n## 4. Changes\n\nIf we introduce a new category of cookie, we will describe it here and ask for your choice again where consent is required.",updated:null,published_at:null},ssr:!0}],dehydratedData:$R[14]={query:$R[15]={stream:$R[16]=($R[17]=(stream) => new ReadableStream({ start(controller) {
+	stream.on({
+		next(value) {
+			try {
+				controller.enqueue(value);
+			} catch (_error) {}
+		},
+		throw(value) {
+			controller.error(value);
+		},
+		return() {
+			try {
+				controller.close();
+			} catch (_error) {}
+		}
+	});
+} }))($R[18]=($R[19]=() => {
+	const buffer = [];
+	const listeners = [];
+	let alive = true;
+	let success = false;
+	let count = 0;
+	const internal = {
+		flush(value, mode, x) {
+			for (x = 0; x < count; x++) {
+				const listener = listeners[x];
+				if (listener) listener[mode](value);
+			}
+		},
+		up(listener, x, z, current) {
+			for (x = 0, z = buffer.length; x < z; x++) {
+				current = buffer[x];
+				if (!alive && x === z - 1) listener[success ? "return" : "throw"](current);
+				else listener.next(current);
+			}
+		},
+		on(listener, temp = 0) {
+			let subscribed = alive;
+			if (alive) {
+				for (temp = 0; temp < count; temp++) if (!listeners[temp]) break;
+				if (temp === count) count++;
+				listeners[temp] = listener;
+			}
+			internal.up(listener);
+			return () => {
+				if (alive && subscribed) {
+					subscribed = false;
+					listeners[temp] = void 0;
+					while (count > 0 && !listeners[count - 1]) count--;
+					listeners.length = count;
+				}
+			};
+		}
+	};
+	return {
+		__SEROVAL_STREAM__: true,
+		on(listener) {
+			return internal.on(listener);
+		},
+		next(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "next");
+			}
+		},
+		throw(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "throw");
+				alive = false;
+				success = false;
+				listeners.length = 0;
+			}
+		},
+		return(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "return");
+				alive = false;
+				success = true;
+				listeners.length = 0;
+			}
+		}
+	};
+})())}}})($R["tsr"]);{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="/assets/index-DDZ6HBHd.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script><script>($R=>$R[18].return(void 0))($R["tsr"]);$_TSR.e();document.currentScript.remove()</script></body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex, nofollow"><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.removeItem=function(k){if(k==='base44_access_token'){try{var t=this.getItem(k);t&&(document.cookie='base44_sign_out_token='+encodeURIComponent(t)+';path=/api/apps/auth/logout;max-age=60'+(location.protocol!=='https:'?';SameSite=Strict':window.top!==window.self?';SameSite=None;Secure;Partitioned':';SameSite=Strict;Secure'))}catch(e){}}return o.call(this,k)}})();</script><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link as="image" href="/media/2d4c39d4-b40ba226e993c27f4bb898a5f3443fdc_fpg-logo-white.png" rel="preload"/><link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Fjalla+One&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link data-precedence="default" href="/assets/index-D_MK0SEH.css" rel="stylesheet"/><title>About | Fuller Property Group</title><meta content="About on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." name="description"/><link href="/assets/index-DDZ6HBHd.js" rel="modulepreload"/><link href="/assets/jsx-runtime-BiX_BIZ9.js" rel="modulepreload"/><link href="/assets/auth-middleware-DWa7Hyk0.js" rel="modulepreload"/><link href="/assets/not-found-i5RsCZif.js" rel="modulepreload"/><link href="/assets/invariant-CgFvOqN2.js" rel="modulepreload"/><link href="/assets/link-BnZl1UKl.js" rel="modulepreload"/><link href="/assets/useMatch-DL_ag0fI.js" rel="modulepreload"/><link href="/assets/preload-helper-bOBpcnOh.js" rel="modulepreload"/><link href="/assets/useRouter-C4bvzXfC.js" rel="modulepreload"/><link href="/assets/dist-BgIx1jMT.js" rel="modulepreload"/><link href="/assets/dist-BiGSJFeU.js" rel="modulepreload"/><link href="/assets/utils-FREdMtAG.js" rel="modulepreload"/><link href="/assets/dist-Xdu540Lp.js" rel="modulepreload"/><link href="/assets/subscription-D8j3fJ69.js" rel="modulepreload"/><link href="/assets/pricing-store-BwzmeKRX.js" rel="modulepreload"/><link href="/assets/price-ranges-D79HFcza.js" rel="modulepreload"/><link href="/assets/about-Ct3GSK95.js" rel="modulepreload"/><link href="/assets/arrow-up-right-BajBEzmU.js" rel="modulepreload"/><link href="/assets/SiteLayout-CyHUzOT3.js" rel="modulepreload"/><link href="/assets/building-2-BKb2KA9o.js" rel="modulepreload"/><link href="/assets/camera-ChwlLuFN.js" rel="modulepreload"/><link href="/assets/crown-xGKZmT4E.js" rel="modulepreload"/><link href="/assets/house-DFcz4-6p.js" rel="modulepreload"/><link href="/assets/message-square-fwNsS31C.js" rel="modulepreload"/><link href="/assets/PageHero-DZapM_NT.js" rel="modulepreload"/><link href="/media/0cd5270b-8ef19d1f311b2a1fbd4d5d1f808e9a55_fpg-logo-transparent.png" rel="icon" type="image/png"/><link href="/media/0cd5270b-8ef19d1f311b2a1fbd4d5d1f808e9a55_fpg-logo-transparent.png" rel="apple-touch-icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><meta content="About | Fuller Property Group" property="og:title"/><meta content="About on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." property="og:description"/><meta content="/media/1a03e1bd-cc918827290207d5fc815c31c43895a4_logo.png" property="og:image"/><meta content="https://fullerpropertygroupbz.com/about" property="og:url"/><meta content="website" property="og:type"/><meta content="Fuller Property Group" property="og:site_name"/><meta content="About | Fuller Property Group" name="twitter:title"/><meta content="About on Fuller Property Group. Fuller Property Group serves Belize buyers and sellers with invoices, payment." name="twitter:description"/><meta content="/media/1a03e1bd-cc918827290207d5fc815c31c43895a4_logo.png" name="twitter:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://fullerpropertygroupbz.com/about" name="twitter:url"/><meta content="wTm9zLnKbW5uTI9qn6BDmoqGP2LJehSHGT7rkWU38kw" name="google-site-verification"/><link href="https://fullerpropertygroupbz.com/about" rel="canonical"/><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Fuller Property Group", "url": "https://fullerpropertygroupbz.com"}</script><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Fuller Property Group", "url": "https://fullerpropertygroupbz.com", "logo": "/media/249ee189-cc918827290207d5fc815c31c43895a4_logo.png"}</script><script data-seo-source="builder" type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fullerpropertygroupbz.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://fullerpropertygroupbz.com/about"}]}</script><script>
+(function () {
+  var CLOSED_KEY = 'b44_demo_banner_closed';
+  var token = null;
+  try {
+    // The first load still carries the token in the URL: the SDK stores it after this runs.
+    token = new URLSearchParams(location.search).get('access_token') || localStorage.getItem('base44_access_token');
+  } catch (e) {}
+  var claims = null;
+  try {
+    var part = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    claims = JSON.parse(atob(part + '==='.slice((part.length + 3) % 4)));
+  } catch (e) {}
+  if (!claims || claims.synthetic_origin !== 'demo' || !(claims.exp * 1000 > Date.now())) return;
+  try { if (sessionStorage.getItem(CLOSED_KEY)) return; } catch (e) {}
+
+  var show = function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('role', 'status');
+    bar.setAttribute('data-testid', 'b44-demo-banner');
+    bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;margin:0 auto;max-width:560px;z-index:2147483647;'
+      + 'display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:12px;background:#18181b;color:#fafafa;'
+      + 'font:14px/1.4 system-ui,-apple-system,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25)';
+    var text = document.createElement('span');
+    text.style.flex = '1';
+    text.textContent = "This is a demo. File uploads, generating text or images, and payments work once you use the template.";
+    var cta = document.createElement('a');
+    cta.href = "https://app.base44.com/remix-app/6afb92c5e097d38c5af46ac7";
+    cta.target = '_top';
+    cta.setAttribute('data-testid', 'b44-demo-banner-use-template');
+    cta.textContent = "Use template";
+    cta.style.cssText = 'flex:none;padding:6px 12px;border-radius:8px;background:#fafafa;color:#18181b;font-weight:600;text-decoration:none;white-space:nowrap';
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close');
+    close.textContent = '\u00d7';
+    close.style.cssText = 'background:none;border:0;color:inherit;font-size:20px;line-height:1;cursor:pointer;padding:0 4px';
+    var dismiss = function () {
+      bar.remove();
+      observer.disconnect();
+      window.removeEventListener('resize', place);
+      try { sessionStorage.setItem(CLOSED_KEY, '1'); } catch (e) {}
+    };
+    close.onclick = dismiss;
+    bar.appendChild(text);
+    bar.appendChild(cta);
+    bar.appendChild(close);
+    document.body.appendChild(bar);
+    // The "Edit with Base44" badge sits in the same corner on narrow screens: stand above it while it shows.
+    var place = function () {
+      var badge = document.getElementById('base44-edit-badge');
+      var b = badge && badge.getBoundingClientRect();
+      var r = bar.getBoundingClientRect();
+      var overlaps = b && b.height && b.left < r.right && b.right > r.left;
+      bar.style.bottom = (overlaps ? Math.max(16, window.innerHeight - b.top + 8) : 16) + 'px';
+    };
+    place();
+    var observer = new MutationObserver(place);
+    observer.observe(document.body, { childList: true });
+    window.addEventListener('resize', place);
+    // On a phone it covers the app's own bottom controls (a nav bar, an add button): show it once, then step aside.
+    if (window.innerWidth <= 640) setTimeout(dismiss, 10000);
+  };
+  if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+})();
+</script><meta content="on" name="base44-analytics"/><script id="b44-consent-listener">(function () {
+  if (window.__b44Consent) return;
+  var state = {};
+  var listeners = [];
+  function notify(listener) {
+    try {
+      (state[listener.category] === "granted" ? listener.grant : listener.revoke)();
+    } catch (e) {}
+  }
+  function read(entry) {
+    if (!entry || entry[0] !== "consent" || entry[1] !== "update" || !entry[2]) return;
+    for (var category in entry[2]) {
+      state[category] = entry[2][category];
+      for (var i = 0; i < listeners.length; i++) {
+        if (listeners[i].category === category) notify(listeners[i]);
+      }
+    }
+  }
+  var dataLayer = (window.dataLayer = window.dataLayer || []);
+  // The banner may have restored the visitor's saved choice before this script ran.
+  for (var i = 0; i < dataLayer.length; i++) read(dataLayer[i]);
+  var push = dataLayer.push;
+  dataLayer.push = function () {
+    var result = push.apply(dataLayer, arguments);
+    for (var j = 0; j < arguments.length; j++) read(arguments[j]);
+    return result;
+  };
+  window.__b44Consent = {
+    on: function (category, grant, revoke) {
+      var listener = { category: category, grant: grant, revoke: revoke };
+      listeners.push(listener);
+      if (category in state) notify(listener);
+    },
+  };
+})();
+</script><meta content="on" data-source="default" name="base44-visitor-tracking"/><script id="b44-visitor-tracking">(function () {
+  try {
+    if (window.top !== window) return;
+    var CONSENT_CATEGORY = "analytics_storage";
+    var attributes = "; Path=/; Secure; SameSite=Lax";
+    var keep = "; Max-Age=2592000" + attributes;
+    // Read now: the app's router may drop ?ref= before the visitor consents.
+    var referrerId = new URLSearchParams(window.location.search).get("ref");
+    var referrerOrigin = document.referrer && new URL(document.referrer).origin;
+    function write() {
+      if (referrerId && /^[0-9a-f]{24}$/i.test(referrerId)) {
+        document.cookie = "base44_referrer_id=" + referrerId + keep;
+      }
+      // First touch: a return from a sign-in or checkout page must not replace who sent the visitor.
+      var hasOrigin = /(?:^|;\s*)base44_referrer_origin=/.test(document.cookie);
+      if (!hasOrigin && /^https?:\/\//.test(referrerOrigin) && referrerOrigin !== window.location.origin) {
+        document.cookie = "base44_referrer_origin=" + referrerOrigin + keep;
+      }
+    }
+    function clear() {
+      document.cookie = "base44_referrer_id=; Max-Age=0" + attributes;
+      document.cookie = "base44_referrer_origin=; Max-Age=0" + attributes;
+    }
+    var meta = document.querySelector('meta[name="base44-visitor-tracking"]');
+    var signal = navigator.globalPrivacyControl;
+    // Global Privacy Control opts the visitor out of tracking Base44 turned on by default.
+    var optOut = meta && meta.getAttribute("data-source") === "default" && signal;
+    if (meta && meta.getAttribute("data-privacy-signals") === "honor") {
+      optOut = signal || navigator.doNotTrack === "1";
+    }
+    if (optOut) {
+      clear();
+    } else if (meta && meta.content === "consent") {
+      window.__b44Consent.on(CONSENT_CATEGORY, write, clear);
+    } else {
+      write();
+    }
+  } catch (e) {}
+})();
+</script><script src="/nav.js" defer></script><link rel="stylesheet" href="/header.css"><link rel="stylesheet" href="/footer.css"></head><body data-react-root="true"><!--$--><div class="flex min-h-screen flex-col bg-ivory"><header class="fixed inset-x-0 top-0 z-50 transition-all duration-500 border-b-2 border-gold bg-navy shadow-[0_10px_30px_rgba(61,16,29,0.22)]"><div class="container-fpg flex h-[72px] items-center justify-between md:h-[84px]"><a class="group flex items-center" aria-label="Fuller Property Group home" href="/"><img src="/media/2d4c39d4-b40ba226e993c27f4bb898a5f3443fdc_fpg-logo-white.png" alt="Fuller Property Group" class="h-14 w-28 md:h-[68px] md:w-[136px]"/></a><nav class="hidden items-center gap-6 lg:flex xl:gap-8" aria-label="Main"><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/">Home</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/properties?kind=sale">Buy</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/properties?kind=rent">Rent</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/subdivisions">Subdivisions</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/services">Services</a><details data-fpg-drop="" class="relative"><summary class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft cursor-pointer" style="list-style:none">Pricing ▾</summary><div class="bg-navy border border-gold" style="position:absolute;left:0;top:calc(100% + 14px);min-width:230px;z-index:60;display:flex;flex-direction:column;padding:6px 0"><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/listing-plans" style="padding:10px 18px;white-space:nowrap">Listing Plans</a><a class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft" href="/payment-methods" style="padding:10px 18px;white-space:nowrap">Payment Methods</a></div></details></nav><div class="hidden items-center gap-5 lg:flex"><button type="button" class="font-body text-[11px] font-medium uppercase tracking-[0.22em] text-white transition-colors hover:text-gold-soft data-[status=active]:text-gold-soft">Sign In</button><a class="btn-gold" href="/sell">List Your Property<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-3.5 w-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div><div class="flex items-center gap-1 lg:hidden"><button type="button" aria-label="Open menu" aria-expanded="false" class="flex h-10 w-10 items-center justify-center text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button></div></div><div class="overflow-hidden border-t border-white/10 bg-navy lg:hidden max-h-0 opacity-0"><div class="container-fpg flex flex-col gap-1 py-5"><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/">Home</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/properties?kind=sale">Buy</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/properties?kind=rent">Rent</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/subdivisions">Subdivisions</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/services">Services</a><details data-fpg-drop=""><summary class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85 cursor-pointer" style="list-style:none">Pricing ▾</summary><div class="flex flex-col" style="padding-left:16px"><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/listing-plans">Listing Plans</a><a class="border-b border-white/10 py-3 font-body text-[11px] uppercase tracking-[0.22em] text-white/85" href="/payment-methods">Payment Methods</a></div></details><button type="button" class="border-b border-white/10 py-3 text-left font-body text-[11px] uppercase tracking-[0.22em] text-white/85">Sign In</button><a class="btn-gold mt-4 w-full" href="/sell">List Your Property</a></div></div></header><main class="flex-1 pt-[72px] md:pt-[84px]"><section class="fpg-page-hero"><span class="inline-block absolute inset-0 h-full w-full" data-base44-image="" data-base44-image-src="/media/960eda7b-ae9e04ce5ba0b3bb1ff4cfdedbe068e7_generated_image.png"><span class="block relative w-full h-full overflow-hidden"></span></span><div class="fpg-page-hero-content"><div class="container-fpg"><p class="eyebrow text-gold">About Fuller Property Group</p><h1 class="mt-6 max-w-[900px] font-heading text-[clamp(2.2rem,1.3rem+3vw,3.9rem)] leading-[1.06]">A new approach to Belize real estate.</h1><p class="mt-5 max-w-[680px] font-body text-[16px] font-medium leading-relaxed text-white/95">Fuller Property Group is a Belizean digital property marketplace and professional property marketing company built around transparency, accessibility and independence.</p><span class="fpg-page-hero-accent" aria-hidden="true"></span></div></div></section><section class="bg-ivory py-16 md:py-24"><div class="container-fpg"><div class="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16"><div><p class="eyebrow text-[#8A6914]">Who we are</p><h2 class="section-heading mt-2">A marketplace, not a brokerage</h2><div class="space-y-5 font-body text-[15px] leading-[1.85] text-navy/75"><p>Fuller Property Group is a Belizean digital property marketplace and professional property marketing company built around transparency, accessibility and independence.</p><p>Our platform connects property owners and developers directly with prospective buyers and tenants while offering professional tools to showcase properties effectively.</p><p>Through flexible listing subscriptions, innovative technology and optional marketing services, FPG is designed to give property owners greater control over how their properties are marketed.</p><p>We are not a real estate brokerage. FPG does not act as an agent for a buyer or a seller, does not negotiate the price of a property, does not hold deposits or purchase funds, and does not take a commission when a property changes hands.</p></div><div class="mt-8 border-l-2 border-gold bg-white px-6 py-5"><p class="font-body text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8A6914]">Our slogan</p><p class="mt-2 font-heading text-[clamp(1.6rem,1.2rem+1.4vw,2.3rem)] font-bold leading-tight text-navy">Skip the Realtor. No Commissions.</p></div></div><div class="space-y-6"><div class="border border-navy/10 bg-white p-6 sm:p-7"><p class="eyebrow text-[#8A6914]">Mission</p><p class="mt-3 font-body text-[14.5px] leading-[1.85] text-navy/75">To make property marketing in Belize affordable, transparent and accessible: a straightforward subscription instead of a percentage, a listing a buyer can actually read, and a direct line between the person selling and the person buying.</p></div><div class="border border-navy/10 bg-white p-6 sm:p-7"><p class="eyebrow text-[#8A6914]">Vision</p><p class="mt-3 font-body text-[14.5px] leading-[1.85] text-navy/75">A Belizean property market where owners are not obliged to surrender a percentage of their asset to be seen, where buyers can trust what a listing says, and where professional presentation is available to a family selling one house, not only to large developers.</p></div><div class="border border-navy/10 bg-white p-6 sm:p-7"><p class="eyebrow text-[#8A6914]">Commitment</p><p class="mt-3 font-body text-[14.5px] leading-[1.85] text-navy/75">Transparent pricing published before you commit, honest presentation of what a listing does and does not include, and a review process that keeps misleading listings off the marketplace.</p></div></div></div></div></section><section class="bg-white py-16 md:py-24"><div class="container-fpg"><p class="eyebrow text-[#8A6914]">What the platform offers</p><h2 class="section-heading mt-2">Eight things FPG does</h2><div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-percent h-[18px] w-[18px]"><line x1="19" x2="5" y1="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Zero sales commissions</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">FPG takes no percentage of a sale or a rental. The owner keeps the full proceeds of the property they have spent years paying for.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square h-[18px] w-[18px]"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Direct buyer-to-owner contact</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Enquiries are routed straight to the owner. No intermediary filters the message, rewrites the price or controls the conversation.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house h-[18px] w-[18px]"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Property sale listings</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Houses, condominiums, land, commercial buildings and investment property, published with the detail a serious buyer needs.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 h-[18px] w-[18px]"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path><path d="M10 18h4"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Rental listings</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Long and short-term rentals, priced by the advertised monthly rent so tenants and landlords see the same number.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-land-plot h-[18px] w-[18px]"><path d="m12 8 6-3-6-3v10"></path><path d="m8 11.99-5.5 3.14a1 1 0 0 0 0 1.74l8.5 4.86a2 2 0 0 0 2 0l8.5-4.86a1 1 0 0 0 0-1.74L16 12"></path><path d="m6.49 12.85 11.02 6.3"></path><path d="M17.51 12.85 6.5 19.15"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Subdivision developments</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Developers publish a lot inventory with an interactive site plan, lot-level detail and enquiry routing per lot.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera h-[18px] w-[18px]"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Professional marketing services</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Photography, video, drone capture and written marketing copy, produced by FPG for owners who want their property presented properly.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crown h-[18px] w-[18px]"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"></path><path d="M5 21h14"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Standard and Premium subscriptions</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Two plans for published listings. Premium adds placement, presentation and listing analytics for the term purchased.</p></div><div class="border border-navy/10 bg-ivory/60 p-6"><span class="flex h-10 w-10 items-center justify-center border border-gold/50 bg-white text-[#8A6914]"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake h-[18px] w-[18px]"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3 1 11h-2"></path><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path><path d="M3 4h8"></path></svg></span><p class="mt-4 font-body text-[13px] font-semibold uppercase tracking-[0.1em] text-navy">Optional media services</p><p class="mt-2 font-body text-[13px] leading-relaxed text-navy/65">Media work is ordered per property and priced before it starts. Nothing is bundled, and nothing is compulsory.</p></div></div></div></section><section class="bg-navy py-16 text-white md:py-20"><div class="container-fpg"><div class="grid gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16"><div><p class="eyebrow text-gold">No commission does not mean no cost</p><h2 class="mt-3 font-heading text-[clamp(1.7rem,1.3rem+1.4vw,2.4rem)] leading-tight text-white">What you actually pay</h2><p class="mt-4 max-w-[520px] font-body text-[14.5px] leading-[1.85] text-white/75">FPG charges zero sales commissions. Listing subscriptions and optional professional services are published before you commit to anything. Independent legal costs, taxes and government fees remain the responsibility of the parties to a transaction.</p></div><div class="space-y-4"><div class="border border-white/15 bg-white/5 p-5"><p class="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-gold">Subscription fees</p><p class="mt-2 font-body text-[13.5px] leading-relaxed text-white/75">A monthly fee to publish a listing, set by the price band of the property (or the monthly rent for a rental) and by the plan you choose. Rates are shown on the Listing Plans page.</p></div><div class="border border-white/15 bg-white/5 p-5"><p class="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-gold">Optional service charges</p><p class="mt-2 font-body text-[13.5px] leading-relaxed text-white/75">Photography, video, drone capture, copywriting and campaign work are quoted per property. They are optional, and the price is agreed before the work is scheduled.</p></div><p class="font-body text-[12.5px] leading-relaxed text-white/50">Subscriptions renew for the term purchased and can be stopped from your billing page. See the<!-- --> <a class="text-gold underline underline-offset-4" href="/refund-policy">Refund and Cancellation Policy</a> <!-- -->and the<!-- --> <a class="text-gold underline underline-offset-4" href="/terms">Terms and Conditions</a>.</p></div></div></div></section><section class="bg-ivory py-16 md:py-20"><div class="container-fpg"><div class="flex flex-col items-start justify-between gap-6 border border-navy/10 bg-white p-7 sm:flex-row sm:items-center sm:p-9"><div><p class="eyebrow text-[#8A6914]">Ready when you are</p><h2 class="mt-2 font-heading text-[26px] leading-snug text-navy">See what your property could cost to market</h2><p class="mt-2 max-w-[520px] font-body text-[13.5px] leading-relaxed text-navy/65">Price a listing in a minute, with no account required, then decide whether to publish.</p></div><div class="flex flex-wrap gap-3"><a class="btn-maroon" href="/sell">Price my listing<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-3.5 w-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a class="btn-outline-dark" href="/properties">Browse properties</a></div></div></div></section></main><footer class="fpg-footer relative overflow-hidden"><div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.07]" style="background-image:radial-gradient(circle at 20% 30%, #D4AF37 0, transparent 42%), radial-gradient(circle at 78% 68%, #D4AF37 0, transparent 38%)"></div><div class="container-fpg relative py-14 md:py-20"><div class="grid gap-10 border-b border-white/10 pb-12 md:grid-cols-[1.4fr_1fr] md:items-start md:gap-16"><div><p class="font-heading text-3xl leading-none tracking-[0.04em] text-white">FPG</p><p class="mt-3 font-body text-[10px] uppercase leading-relaxed tracking-[0.3em] text-gold">Fuller Property Group</p><p class="mt-6 max-w-[360px] font-body text-sm leading-relaxed text-white/60">Fuller Property Group is Belize&#x27;s owner-direct property marketplace, connecting property owners and developers with buyers and tenants through transparent listing subscriptions and professional marketing services.</p><p class="mt-6 font-heading text-xl italic text-gold">Skip the Realtor. No Commissions.</p></div><div class="md:justify-self-end"><p class="eyebrow text-gold">Let&#x27;s connect.</p><p class="mt-4 max-w-[320px] font-body text-sm leading-relaxed text-white/60">Have a question about listing your property, professional marketing services or subdivision developments? We&#x27;re here to help.</p><div class="mt-6 flex flex-wrap gap-3"><a class="btn-gold" href="/contact">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right h-3.5 w-3.5"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a class="btn-outline-light" href="/sell">List Your Property</a><a class="btn-outline-light" href="/services#quote">Request a Quotation</a></div><p class="mt-5 font-body text-[11px] uppercase tracking-[0.18em] text-white/40">Belize City · Belize</p></div></div><div class="grid grid-cols-2 gap-x-6 gap-y-10 pt-12 md:grid-cols-4"><nav aria-label="Marketplace"><p class="eyebrow text-gold">Marketplace</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/properties?kind=sale">Buy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/properties?kind=rent">Rent</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/subdivisions">Subdivisions</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/sell">List a Property</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/listing-plans">Listing Plans</a></li></ul></nav><nav aria-label="Company"><p class="eyebrow text-gold">Company</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold active" href="/about" data-status="active" aria-current="page">About Us</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/services">Our Services</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/contact">Contact Us</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/faq">Frequently Asked Questions</a></li></ul></nav><nav aria-label="Trust and Safety"><p class="eyebrow text-gold">Trust and Safety</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/property-verification">Property Verification</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/safety">Safety and Fraud Prevention</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/listing-guidelines">Listing Guidelines</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/report-listing">Report a Listing</a></li></ul></nav><nav aria-label="Legal"><p class="eyebrow text-gold">Legal</p><ul class="mt-5 space-y-3"><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/terms">Terms and Conditions</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/privacy">Privacy Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/refund-policy">Refund and Cancellation Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/cookie-policy">Cookie Policy</a></li><li><a class="font-body text-[11.5px] uppercase leading-snug tracking-[0.12em] text-white/65 transition-colors hover:text-gold" href="/legal-disclaimer">Legal Disclaimer</a></li></ul></nav></div><div class="mt-12 flex flex-col gap-5 border-t border-white/10 pt-7 text-white/40 md:flex-row md:items-center md:justify-between"><p class="font-body text-[10px] uppercase tracking-[0.2em]">© <!-- -->2026<!-- --> Fuller Property Group. All rights reserved.</p><p class="max-w-[560px] font-body text-[11px] leading-relaxed text-white/35">FPG is a property marketplace and marketing company. It is not a real estate brokerage, takes no sales commission, and does not take part in the transaction between a buyer and an owner. Subscription fees and optional service charges apply to owners.</p></div></div></footer></div><!--/$--><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><script type="module">
+if (window.self === window.top) {
+  let lastPath = "";
+  // The visitor's analytics_storage choice from window.__b44Consent; null until one is known.
+  let consentGranted = null;
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  // Same rules as @base44/sdk analytics. Read on every send: the server sets the meta.
+  function analyticsMode() {
+    const meta = document.querySelector('meta[name="base44-analytics"]');
+    return meta ? meta.getAttribute("content") : null;
+  }
+  function deniedBefore() {
+    try {
+      return window.localStorage.getItem("base44_analytics_denied") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+  function mayTrack() {
+    const mode = analyticsMode();
+    if (mode === "off") return false;
+    if (mode === "consent") return consentGranted === true;
+    if (mode === "on") return consentGranted === null ? !deniedBefore() : consentGranted;
+    return true;
+  }
+  function trackPageView() {
+    if (!mayTrack()) return;
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6afb92c5e097d38c5af46ac7";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  // A module script runs after the head's classic scripts, so the listener exists by now.
+  // Without it, "consent" never sends and "on" relies on the saved Decline only.
+  try {
+    if (window.__b44Consent) {
+      window.__b44Consent.on(
+        "analytics_storage",
+        function () {
+          consentGranted = true;
+          trackPageView();
+        },
+        function () {
+          consentGranted = false;
+          // A later grant sends the page the visitor is on, even one they saw before.
+          lastPath = "";
+        }
+      );
+    }
+  } catch (e) {}
+  trackPageView();
+}
+</script><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-DDZ6HBHd.js","/assets/jsx-runtime-BiX_BIZ9.js","/assets/auth-middleware-DWa7Hyk0.js","/assets/not-found-i5RsCZif.js","/assets/invariant-CgFvOqN2.js","/assets/link-BnZl1UKl.js","/assets/useMatch-DL_ag0fI.js","/assets/preload-helper-bOBpcnOh.js","/assets/useRouter-C4bvzXfC.js","/assets/dist-BgIx1jMT.js","/assets/dist-BiGSJFeU.js","/assets/utils-FREdMtAG.js","/assets/dist-Xdu540Lp.js","/assets/subscription-D8j3fJ69.js","/assets/pricing-store-BwzmeKRX.js","/assets/price-ranges-D79HFcza.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-DDZ6HBHd.js"}}]},"/about":$R[8]={preloads:$R[9]=["/assets/about-Ct3GSK95.js","/assets/arrow-up-right-BajBEzmU.js","/assets/SiteLayout-CyHUzOT3.js","/assets/building-2-BKb2KA9o.js","/assets/camera-ChwlLuFN.js","/assets/crown-xGKZmT4E.js","/assets/house-DFcz4-6p.js","/assets/message-square-fwNsS31C.js","/assets/PageHero-DZapM_NT.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1797200903038,s:"success",ssr:!0},$R[12]={i:" about about",u:1797200903038,s:"success",ssr:!0}],dehydratedData:$R[13]={query:$R[14]={stream:$R[15]=($R[16]=(stream) => new ReadableStream({ start(controller) {
+	stream.on({
+		next(value) {
+			try {
+				controller.enqueue(value);
+			} catch (_error) {}
+		},
+		throw(value) {
+			controller.error(value);
+		},
+		return() {
+			try {
+				controller.close();
+			} catch (_error) {}
+		}
+	});
+} }))($R[17]=($R[18]=() => {
+	const buffer = [];
+	const listeners = [];
+	let alive = true;
+	let success = false;
+	let count = 0;
+	const internal = {
+		flush(value, mode, x) {
+			for (x = 0; x < count; x++) {
+				const listener = listeners[x];
+				if (listener) listener[mode](value);
+			}
+		},
+		up(listener, x, z, current) {
+			for (x = 0, z = buffer.length; x < z; x++) {
+				current = buffer[x];
+				if (!alive && x === z - 1) listener[success ? "return" : "throw"](current);
+				else listener.next(current);
+			}
+		},
+		on(listener, temp = 0) {
+			let subscribed = alive;
+			if (alive) {
+				for (temp = 0; temp < count; temp++) if (!listeners[temp]) break;
+				if (temp === count) count++;
+				listeners[temp] = listener;
+			}
+			internal.up(listener);
+			return () => {
+				if (alive && subscribed) {
+					subscribed = false;
+					listeners[temp] = void 0;
+					while (count > 0 && !listeners[count - 1]) count--;
+					listeners.length = count;
+				}
+			};
+		}
+	};
+	return {
+		__SEROVAL_STREAM__: true,
+		on(listener) {
+			return internal.on(listener);
+		},
+		next(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "next");
+			}
+		},
+		throw(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "throw");
+				alive = false;
+				success = false;
+				listeners.length = 0;
+			}
+		},
+		return(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "return");
+				alive = false;
+				success = true;
+				listeners.length = 0;
+			}
+		}
+	};
+})())}}})($R["tsr"]);{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="/assets/index-DDZ6HBHd.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script><script>($R=>$R[17].return(void 0))($R["tsr"]);$_TSR.e();document.currentScript.remove()</script></body></html>

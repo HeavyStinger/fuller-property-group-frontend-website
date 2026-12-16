@@ -1,0 +1,61 @@
+/* Site header, the same on every page.
+   Solid off-black with white links; below 1360px the links fold into a hamburger menu.
+   The home page overrides the at-rest look in hero.css (clear over the photo).
+   Every font size is a whole multiple of 1.618px (--u). */
+:root{--u:1.618px}
+
+/* sits above maps and other positioned content */
+body:has(header) header.fixed{z-index:2000;background:#16181A;border-bottom:1px solid rgba(255,255,255,.08);box-shadow:none}
+body:has(header) header.fixed:not(.shadow-none),body:has(header) header.fixed:has([aria-expanded=true]){box-shadow:0 8px 24px rgba(0,0,0,.2)}
+
+@media (min-width:1024px){
+  /* links sit on the right, beside Sign In */
+  body:has(header) header.fixed>.container-fpg{justify-content:flex-start;column-gap:clamp(20px,2.4vw,32px)}
+  body:has(header) header.fixed nav[aria-label=Main]{margin-left:auto}
+}
+
+/* the logo is plain white on the dark header */
+body:has(header) header.fixed a[aria-label="Fuller Property Group home"] img{filter:brightness(0) invert(1)}
+
+/* links */
+body:has(header) header.fixed :is(nav[aria-label=Main]>a,nav[aria-label=Main]>details>summary,.container-fpg>div>a:not(.btn-gold),.container-fpg>div>button){color:#fff;opacity:.8;font-size:calc(var(--u)*9);font-weight:600;letter-spacing:0;text-transform:none;transition:opacity .3s ease}
+body:has(header) header.fixed :is(nav[aria-label=Main]>a,nav[aria-label=Main]>details>summary,.container-fpg>div>a:not(.btn-gold),.container-fpg>div>button):is(:hover,:focus-visible){color:#fff;opacity:1}
+/* underline draws in from the left; the current page keeps it */
+body:has(header) header.fixed :is(nav[aria-label=Main]>a,nav[aria-label=Main]>details>summary,.container-fpg>div>button:not([aria-label$=menu])){padding-block:6px;background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;transition:opacity .3s ease,background-size .35s cubic-bezier(.22,1,.36,1)}
+body:has(header) header.fixed :is(nav[aria-label=Main]>a,nav[aria-label=Main]>details>summary,.container-fpg>div>button:not([aria-label$=menu])):is(:hover,:focus-visible),
+body:has(header) header.fixed nav[aria-label=Main]>a[data-status=active],
+body:has(header) header.fixed details[data-fpg-drop]:has(a[aria-current])>summary{background-size:100% 2px;opacity:1}
+
+/* List Your Property button: rounded, with a solid step that squashes when pressed */
+body:has(header) header.fixed .btn-gold{--sh:#b9c0c5;background:#fff;border:0;color:#16181A;border-radius:12px;font-size:calc(var(--u)*9);font-weight:600;line-height:1;letter-spacing:0;text-transform:none;box-shadow:0 3px 0 var(--sh);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1),background-color .3s ease}
+body:has(header) header.fixed .btn-gold:hover{background:#fff;color:#16181A;transform:translateY(-1px);box-shadow:0 4px 0 var(--sh)}
+body:has(header) header.fixed .btn-gold:active{transform:translateY(2px);box-shadow:0 1px 0 var(--sh);transition-duration:.08s}
+
+/* Pricing dropdown */
+body:has(header) header.fixed details>div{background:#16181A;border:1px solid rgba(255,255,255,.14);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+body:has(header) header.fixed details>div a{color:#fff;font-size:calc(var(--u)*9);font-weight:600;letter-spacing:0;text-transform:none;border-radius:8px;transition:background-color .25s ease}
+body:has(header) header.fixed details>div a:hover{background:rgba(255,255,255,.1)}
+
+/* slide-down menu */
+body:has(header) header.fixed>div:nth-child(2){background:#16181A;border-color:rgba(255,255,255,.12)}
+body:has(header) header.fixed>div:nth-child(2).max-h-0{border-color:transparent}
+body:has(header) header.fixed>div:nth-child(2) :is(a:not(.btn-gold),button,summary){color:#fff;border-color:rgba(255,255,255,.12);font-size:calc(var(--u)*9);font-weight:600;letter-spacing:0;text-transform:none}
+body:has(header) header.fixed>div:nth-child(2) details>div{border:0;box-shadow:none}
+
+/* hamburger: bigger, white, rounded lines */
+body:has(header) header.fixed .container-fpg>div>button[aria-label$=menu]{width:46px;height:46px;border-radius:10px;opacity:1;text-shadow:none}
+body:has(header) header.fixed button[aria-label$=menu] svg{width:32px;height:32px;stroke-width:2.25;stroke-linecap:round}
+
+/* below 1360px the links fold into the hamburger menu */
+@media (min-width:1024px) and (max-width:1359px){
+  body:has(header) header.fixed nav[aria-label=Main]{display:none}
+  body:has(header) header.fixed>.container-fpg{column-gap:12px}
+  body:has(header) header.fixed>.container-fpg>div:first-of-type{margin-left:auto}
+  body:has(header) header.fixed>.container-fpg>div:first-of-type>:not(.btn-gold){display:none}
+  body:has(header) header.fixed>.container-fpg>div:last-of-type{display:flex}
+  body:has(header) header.fixed>div:nth-child(2){display:block}
+}
+
+@media (prefers-reduced-motion:reduce){
+  body:has(header) header.fixed :is(.btn-gold,nav a,nav summary,.container-fpg>div>button,details>div a){transition:none}
+}

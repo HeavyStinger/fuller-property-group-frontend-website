@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-BiX_BIZ9.js";import{Ot as t}from"./index-DDZ6HBHd.js";import{t as n}from"./LegalPage-DtTyTvW2.js";var r=e(),i=`/media/c34701ce-41ed1fa91e390bb914d48b5bcd447e90_generated_image.png`;function a(){return(0,r.jsx)(n,{policy:t.useLoaderData(),image:i})}export{a as component};

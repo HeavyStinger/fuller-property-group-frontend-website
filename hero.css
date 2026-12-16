@@ -1,0 +1,84 @@
+/* Home page hero, and the header while the home page is showing.
+   Every font size is a whole multiple of 1.618px (--u). */
+:root{--u:1.618px}
+.fpg-home-hero{--frost:#F3F5F6;--frost-rgb:243,245,246;--black:#16181A;--grey:#4F565C;--line:#DCE1E4;--blue:#1565d8;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:clamp(640px,100svh,880px);padding-top:84px;background:var(--frost);color:var(--black);font:400 calc(var(--u)*10)/1.55 "Public Sans",system-ui,sans-serif}
+.fpg-home-hero .fh-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 60%;filter:brightness(.68)}
+/* white on the left, fading out just past the headline; on very wide screens it moves in with the content */
+.fpg-home-hero::before{--g:max(0px,50% - 760px);content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--frost) 0,rgba(var(--frost-rgb),.93) calc(var(--g) + min(23%,350px)),rgba(var(--frost-rgb),.62) calc(var(--g) + min(32%,486px)),rgba(var(--frost-rgb),.22) calc(var(--g) + min(40%,608px)),rgba(var(--frost-rgb),0) calc(var(--g) + min(48%,730px)))}
+.fpg-home-hero .fh-inner{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;align-items:center;padding-bottom:40px}
+.fpg-home-hero h1,.fpg-home-hero h2{margin:0;font-family:"Fjalla One",sans-serif;font-weight:400;font-synthesis-weight:none;letter-spacing:0;color:var(--black);text-wrap:balance}
+.fpg-home-hero h1{font-size:calc(var(--u)*30);line-height:1.05;max-width:15ch}
+@media (min-width:1024px){.fpg-home-hero h1{font-size:calc(var(--u)*35)}}
+@media (min-width:1280px){.fpg-home-hero h1{font-size:calc(var(--u)*40)}}
+@media (min-width:1440px){.fpg-home-hero h1{font-size:calc(var(--u)*48)}}
+.fpg-home-hero .fh-copy>p{margin:4px 0 36px;font-size:calc(var(--u)*10);font-weight:500;color:#2b3034}
+@media (min-width:1280px){.fpg-home-hero .fh-copy>p{font-size:calc(var(--u)*12)}}
+.fpg-home-hero .fh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+/* Buttons: rounded, with a solid "step" under them that squashes when pressed */
+.fpg-home-hero .fh-btn{--sh:#454b51;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border:0;border-radius:12px;background:var(--black);color:#fff;font-weight:600;font-size:calc(var(--u)*9);line-height:1;white-space:nowrap;box-shadow:0 4px 0 var(--sh);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s cubic-bezier(.22,1,.36,1),background-color .3s ease,color .3s ease}
+.fpg-home-hero .fh-btn:hover{background:#000;transform:translateY(-1px);box-shadow:0 5px 0 var(--sh)}
+.fpg-home-hero .fh-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--sh);transition-duration:.08s}
+.fpg-home-hero .fh-btn svg{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.fpg-home-hero .fh-btn:hover svg{transform:translateX(3px)}
+.fpg-home-hero .fh-btn-line{--sh:#b9c0c5;background:rgba(var(--frost-rgb),.92);color:var(--black)}
+.fpg-home-hero .fh-btn-line:hover{--sh:#454b51;background:var(--black);color:#fff}
+.fpg-home-hero :focus-visible{outline:3px solid var(--black);outline-offset:2px}
+
+/* savings slider */
+.fpg-home-hero .fh-save{background:#fff;border-radius:6px;padding:24px 26px 22px;box-shadow:0 2px 8px rgba(0,0,0,.08),0 16px 44px rgba(0,0,0,.22)}
+.fpg-home-hero .fh-save h2{font-size:calc(var(--u)*15);line-height:1.2;margin-bottom:14px}
+.fpg-home-hero .fh-save label{display:block;font-size:calc(var(--u)*8);color:var(--grey)}
+.fpg-home-hero .fh-save output{display:block;font-family:"Fjalla One",sans-serif;font-size:calc(var(--u)*25);line-height:1.15;font-variant-numeric:tabular-nums}
+.fpg-home-hero input[type=range]{--fill:0%;-webkit-appearance:none;appearance:none;display:block;width:100%;height:28px;margin:4px 0 10px;background:none;cursor:pointer}
+.fpg-home-hero input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--blue) var(--fill),var(--line) var(--fill))}
+.fpg-home-hero input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7.5px;border-radius:50%;border:0;background:var(--blue);box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.fpg-home-hero input[type=range]::-moz-range-track{height:3px;border-radius:3px;background:var(--line)}
+.fpg-home-hero input[type=range]::-moz-range-progress{height:3px;border-radius:3px;background:var(--blue)}
+.fpg-home-hero input[type=range]::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--blue)}
+.fpg-home-hero dl{margin:0;border-top:1px solid var(--line)}
+.fpg-home-hero dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.fpg-home-hero dt{color:var(--grey);font-size:calc(var(--u)*9)}
+.fpg-home-hero dd{margin:0;font-weight:700;font-size:calc(var(--u)*9);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* the cost you avoid */
+.fpg-home-hero dl div:first-child :is(dt,dd){color:#d32f2f}
+.fpg-home-hero .fh-keep{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:14px 0;font-weight:700}
+.fpg-home-hero .fh-keep b{font-family:"Fjalla One",sans-serif;font-weight:400;font-size:calc(var(--u)*23);line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fpg-home-hero .fh-save .fh-btn{display:flex;width:100%}
+.fpg-home-hero small{display:block;text-align:center;text-wrap:balance;margin-top:10px;color:var(--grey);font-size:calc(var(--u)*8);line-height:1.45}
+
+/* narrower page gutter, for the header and every section on the home page so they stay lined up */
+body:has(.fpg-home-hero) .container-fpg{max-width:1520px;padding-inline:1rem}
+@media (min-width:640px){body:has(.fpg-home-hero) .container-fpg{padding-inline:1.5rem}}
+@media (min-width:1024px){body:has(.fpg-home-hero) .container-fpg{padding-inline:2rem}}
+
+/* Header on the home page only: clear at rest over the photo, solid once you scroll or open the menu
+   (the solid look, links and hamburger come from header.css). */
+body:has(.fpg-home-hero) header.fixed.shadow-none:not(:has([aria-expanded=true])){background:transparent;border-bottom-color:transparent}
+body:has(.fpg-home-hero) header.fixed a[aria-label="Fuller Property Group home"] img{transition:filter .5s ease,opacity .5s ease}
+body:has(.fpg-home-hero) header.fixed.shadow-none:not(:has([aria-expanded=true])) a[aria-label="Fuller Property Group home"] img{filter:brightness(0);opacity:.88}
+body:has(.fpg-home-hero) header.fixed:not(.shadow-none) a[aria-label="Fuller Property Group home"] img,
+body:has(.fpg-home-hero) header.fixed:has([aria-expanded=true]) a[aria-label="Fuller Property Group home"] img{filter:brightness(0) invert(1);opacity:1}
+body:has(.fpg-home-hero) header.fixed.shadow-none :is(nav[aria-label=Main]>a,nav[aria-label=Main]>details>summary,.container-fpg>div>a:not(.btn-gold),.container-fpg>div>button){text-shadow:0 1px 4px rgba(0,0,0,.4)}
+body:has(.fpg-home-hero) header.fixed .container-fpg>div>button[aria-label$=menu]{text-shadow:none}
+
+@media (max-width:899px){
+  /* phone: the photo fills the whole hero and a flat grey is blended into it (screen) to whiten it a little */
+  .fpg-home-hero{display:block;min-height:0;padding-top:72px;background:#626870}
+  .fpg-home-hero .fh-bg{height:100%;filter:none;mix-blend-mode:screen;object-position:center}
+  .fpg-home-hero::before{display:none}
+  .fpg-home-hero .fh-inner{display:block;padding-block:0 28px}
+  .fpg-home-hero .fh-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 72px - 56px);text-align:center}
+  .fpg-home-hero h1{font-size:calc(var(--u)*25)}
+  .fpg-home-hero .fh-copy>p{margin:8px 0 28px}
+  .fpg-home-hero .fh-actions{display:grid;gap:16px;width:100%;max-width:360px}
+  .fpg-home-hero .fh-save{max-width:520px;margin-inline:auto;padding:20px 18px}
+  .fpg-home-hero .fh-keep{font-size:calc(var(--u)*9)}
+  .fpg-home-hero .fh-keep span{white-space:nowrap}
+  .fpg-home-hero .fh-keep b{font-size:calc(var(--u)*17)}
+  /* the hamburger sits on a dark square so it shows over the whitened photo */
+  body:has(.fpg-home-hero) header.fixed.shadow-none .container-fpg>div>button[aria-label$=menu]{background:#16181A}
+}
+@media (min-width:480px) and (max-width:899px){
+  .fpg-home-hero h1{font-size:calc(var(--u)*30)}
+  .fpg-home-hero .fh-keep b{font-size:calc(var(--u)*20)}
+}

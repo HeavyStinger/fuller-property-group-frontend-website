@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-BiX_BIZ9.js";import{l as n}from"./leaflet-BhcjUGZd.js";var r=e(t(),1);function i(){return n().map}function a(e){let t=i();return(0,r.useEffect)(function(){return t.on(e),function(){t.off(e)}},[t,e]),t}export{a as n,i as t};
